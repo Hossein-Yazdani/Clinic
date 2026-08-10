@@ -34,7 +34,7 @@ function Home() {
                                 رزرو نوبت آنلاین
                             </Link>
                             <Link to="/doctors" className="border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">
-                                مشاهده پزشکان
+                                متخصصان ما
                             </Link>
                         </div>
                     </div>
