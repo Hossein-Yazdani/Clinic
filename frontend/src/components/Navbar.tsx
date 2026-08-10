@@ -50,8 +50,12 @@ function Navbar() {
 
                     <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-gray-600 font-medium">
                         <NavLink to="/" end className={desktopLinkClass}>خانه</NavLink>
-                        <NavLink to="/doctors" className={desktopLinkClass}>پزشکان</NavLink>
+                        <NavLink to="/doctors" className={desktopLinkClass}>متخصصین</NavLink>
                         <NavLink to="/articles" className={desktopLinkClass}>مقالات</NavLink>
+                        <NavLink to="/articles" className={desktopLinkClass}>مقالات</NavLink>
+                        <NavLink to="/articles" className={desktopLinkClass}>تعرفه ها</NavLink>
+                        <NavLink to="/articles" className={desktopLinkClass}>درباره ما</NavLink>
+
                         <Link to="/appointment" className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition shadow-sm hover:shadow-md">
                             رزرو نوبت
                         </Link>
