@@ -6,8 +6,8 @@ const mobileLinks = [
     { to: '/', label: 'خانه', icon: Home },
     { to: '/doctors', label: 'متخصصان', icon: Users },
     { to: '/articles', label: 'مقالات', icon: Newspaper },
-    { to: '/prices', label: 'تعرفه ها', icon: DollarSign },
-    { to: '/prices', label: ' درباره ما', icon: Info },
+    { to: '/price', label: 'تعرفه ها', icon: DollarSign },
+    { to: '/about', label: ' درباره ما', icon: Info },
 
 
 ];
@@ -45,16 +45,15 @@ function Navbar() {
                 <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
                     <Link to="/" className="flex items-center gap-2 text-xl sm:text-2xl font-bold text-blue-600 shrink-0">
                         <Activity size={28} className="text-blue-600" />
-                        <span>کلینیک ارتوپدی فنی</span>
+                        <span>کلینیک ارتوپد فنی اطلس </span>
                     </Link>
 
                     <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-gray-600 font-medium">
                         <NavLink to="/" end className={desktopLinkClass}>خانه</NavLink>
                         <NavLink to="/doctors" className={desktopLinkClass}>متخصصین</NavLink>
                         <NavLink to="/articles" className={desktopLinkClass}>مقالات</NavLink>
-                        <NavLink to="/articles" className={desktopLinkClass}>مقالات</NavLink>
-                        <NavLink to="/articles" className={desktopLinkClass}>تعرفه ها</NavLink>
-                        <NavLink to="/articles" className={desktopLinkClass}>درباره ما</NavLink>
+                        <NavLink to="/price" className={desktopLinkClass}>تعرفه ها</NavLink>
+                        <NavLink to="/about" className={desktopLinkClass}>درباره ما</NavLink>
 
                         <Link to="/appointment" className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition shadow-sm hover:shadow-md">
                             رزرو نوبت

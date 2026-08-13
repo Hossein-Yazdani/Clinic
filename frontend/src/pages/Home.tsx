@@ -69,7 +69,7 @@ function Home() {
                     <div className="w-12 h-12 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
                         <Stethoscope />
                     </div>
-                    <h3 className="font-bold text-lg text-gray-800">پزشکان متخصص</h3>
+                    <h3 className="font-bold text-lg text-gray-800">متخصصین با تجربه</h3>
                     <p className="text-gray-500 text-sm mt-2">تیم مجرب و باتجربه در زمینه جراحی و فنی ارتوپدی</p>
                 </div>
                 <div className="w-full p-6">
