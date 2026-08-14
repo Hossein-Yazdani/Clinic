@@ -2,7 +2,7 @@
 import { useQuery } from '@tanstack/react-query';
 import api from '../api/axios';
 import type { Doctor } from '../types';
-
+import { User } from 'lucide-react'
 const fetchDoctors = async (): Promise<Doctor[]> => {
     const response = await api.get('/doctors');
     return response.data;
@@ -23,9 +23,17 @@ function Doctors() {
                 {doctors?.map((doctor) => (
                     <div key={doctor.id} className="bg-white p-6 rounded-lg shadow-md text-center">
                         {/* عکس پزشک را بعداً اضافه می‌کنیم، فعلاً یک دایره نمایش می‌دهیم */}
-                        <div className="w-24 h-24 bg-blue-100 rounded-full mx-auto mb-4 flex items-center justify-center text-blue-600 text-3xl font-bold">
-                            {doctor.name.charAt(0)}
-                        </div>
+                        {doctor.image_url ? (
+                            <img
+                                src={doctor.image_url}
+                                alt={doctor.name}
+                                className="w-24 h-24 rounded-full mx-auto mb-6 object-cover border-4 border-blue-50 shadow-sm"
+                            />
+                        ) : (
+                            <div className="w-24 h-24 bg-blue-50 rounded-full mx-auto mb-6 flex items-center justify-center text-blue-600">
+                                <User size={40} />
+                            </div>
+                        )}
                         <h2 className="text-xl font-bold text-gray-800">{doctor.name}</h2>
                         <p className="text-blue-600 font-medium mt-1">{doctor.specialty}</p>
                         <p className="text-gray-500 text-sm mt-3">{doctor.bio}</p>

@@ -13,6 +13,7 @@ export interface Doctor {
     specialty: string;
     bio: string;
     image: string | null;
+    image_url: string | null;
 }
 
 export interface Article {
