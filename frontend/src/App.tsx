@@ -7,6 +7,8 @@ import AppointmentPage from './pages/Appointment';
 import Doctors from './pages/Doctors'; // جدید
 import ServiceDetail from './pages/ServiceDetail'; // جدید
 import Articles from './pages/Articles';
+import Pricing from './pages/Pricing';
+
 import ArticleDetail from './pages/ArticleDetail';
 
 const queryClient = new QueryClient();
@@ -23,6 +25,8 @@ function App() {
                         <Route path="services/:slug" element={<ServiceDetail />} />
                         <Route path="articles" element={<Articles />} />
                         <Route path="articles/:slug" element={<ArticleDetail />} />
+                        <Route path="pricing" element={<Pricing />} />
+
                     </Route>
                 </Routes>
             </BrowserRouter>

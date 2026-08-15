@@ -6,9 +6,8 @@ const mobileLinks = [
     { to: '/', label: 'خانه', icon: Home },
     { to: '/doctors', label: 'متخصصان', icon: Users },
     { to: '/articles', label: 'مقالات', icon: Newspaper },
-    { to: '/price', label: 'تعرفه ها', icon: DollarSign },
+    { to: '/pricing', label: 'تعرفه ها', icon: DollarSign },
     { to: '/about', label: ' درباره ما', icon: Info },
-
 
 ];
 function Navbar() {
@@ -52,7 +51,7 @@ function Navbar() {
                         <NavLink to="/" end className={desktopLinkClass}>خانه</NavLink>
                         <NavLink to="/doctors" className={desktopLinkClass}>متخصصین</NavLink>
                         <NavLink to="/articles" className={desktopLinkClass}>مقالات</NavLink>
-                        <NavLink to="/price" className={desktopLinkClass}>تعرفه ها</NavLink>
+                        <NavLink to="/pricing" className={desktopLinkClass}>تعرفه ها</NavLink>
                         <NavLink to="/about" className={desktopLinkClass}>درباره ما</NavLink>
 
                         <Link to="/appointment" className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition shadow-sm hover:shadow-md">
